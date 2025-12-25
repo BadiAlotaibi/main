@@ -1,0 +1,5 @@
+{
+  "name": "LOTO management",
+  "description": "A high-performance locker management system with real-time status tracking, duration timers, and AI-powered security analysis.",
+  "requestFramePermissions": []
+}
